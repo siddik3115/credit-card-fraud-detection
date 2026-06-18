@@ -1,0 +1,4 @@
+- [ ] Add Streamlit deployment scaffolding (Dockerfile + README_DEPLOY.md)
+- [ ] Verify local run instructions in README_DEPLOY.md (streamlit run app.py)
+- [ ] Keep app behavior unchanged (user uploads dataset; training runs on button)
+- [ ] Confirm deployment “link” instructions for Streamlit Community Cloud (GitHub -> deploy)
